@@ -1067,7 +1067,7 @@ asset_sha256() {
     ssh-ws-v1.3.1-linux-arm64.tar.gz) echo "b34e872b996ea91b30ee995ff2ee2fce847c6c2e159c68b2f0fdc5ba257aa9ec" ;;
     ssh-ws-v1.3.1-linux-armv7.tar.gz) echo "14563ab24c7a657e1de6a8d5ff5d04b4ac7a516c6252341763542205fc8f6cf0" ;;
     # vpnauto/sshws commit 85f8f0f: the wild-HTTP engine (pure C), amd64
-    ssh-ws-wild-amd64)        echo "04ee290e8b00c3e1f6e9c048879152df963158f26cf29377384a0ae1a43ebfaf" ;;
+    ssh-ws-wild-amd64)        echo "44fa934d1c5dc147f243cae35332aeb3ebb24e792d6c58b7b292b29238ad081a" ;;
     *) return 1 ;;
   esac
 }
